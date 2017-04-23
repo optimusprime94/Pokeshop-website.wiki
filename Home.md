@@ -1,1 +1,1 @@
-![](Pokeshop-website/CodeBustersWMU1/Dokumentation/Skärmbild (61).png) Welcome to the Pokeshop-website wiki!
+![pokemon](https://github.com/optimusprime94/Pokeshop-website/blob/master/CodeBustersWMU1/Dokumentation/Sk%C3%A4rmbild%20(61).png?raw=true)
